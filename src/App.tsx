@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { Header } from './components/Header';
 import { UploadZone } from './components/UploadZone';
 import { UploadResults } from './components/UploadResults';
@@ -431,6 +432,7 @@ export default function App() {
       </footer>
 
       <NotificationStack notifications={notifications} onDismiss={dismissNotification} />
+      <SpeedInsights />
     </div>
   );
 }
