@@ -1,0 +1,6 @@
+{
+  "name": "ImageURL",
+  "description": "Upload any image and instantly generate a direct public HTTPS link powered by Cloudinary.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
