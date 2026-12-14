@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { Header } from './components/Header';
 import { UploadZone } from './components/UploadZone';
 import { UploadResults } from './components/UploadResults';
@@ -431,6 +432,7 @@ export default function App() {
       </footer>
 
       <NotificationStack notifications={notifications} onDismiss={dismissNotification} />
+      <Analytics />
     </div>
   );
 }
